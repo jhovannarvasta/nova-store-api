@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: nova-store-api
+  jpa:
+    database: postgresql
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+  datasource:
+    url: jdbc:postgresql://localhost:5432/nova_store
+    username: postgres
+    password: nova
+    driver-class-name: org.postgresql.Driver
+    
