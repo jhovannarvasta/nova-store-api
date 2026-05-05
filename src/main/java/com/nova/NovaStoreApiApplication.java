@@ -1,0 +1,13 @@
+package com.nova;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class NovaStoreApiApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(NovaStoreApiApplication.class, args);
+	}
+
+}
