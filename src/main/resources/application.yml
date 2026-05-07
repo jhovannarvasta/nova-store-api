@@ -12,6 +12,10 @@ spring:
     password: nova
     driver-class-name: org.postgresql.Driver
 
+jwt:
+  secret: 4PMYLIMYXJcvA+qCvmp9iz9iMvxgTmGmY7KL5Z7S8tTvOXEBm60JxLikY/6cNzGqG/hrezRak38top6hoGNJoA==
+  expiration: 86400000
+
 server:
   port: 9000
   servlet:
