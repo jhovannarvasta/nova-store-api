@@ -15,7 +15,7 @@ public interface UserRepository extends JpaRepository<User, Long> {
     @Query("""
             select distinct u
             from User u
-            join fetch u.userRole ur
+            join fetch u.userRoles ur
             join fetch ur.role r
             where u.email = :email
             """)
